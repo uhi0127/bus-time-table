@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
         new Interface_slide('8-1', './public/images/8-1.jpeg', 'KST', '2026-06-15'),
         new Interface_slide('22', './public/images/22.jpg', 'KST 관리자', '2025-12-01'),
         new Interface_slide('66', './public/images/66.jpg', 'KST 관리자', '2025-03-11'),
-        new Interface_slide('90', './public/images/90.jpg', 'KST 관리자', '2025-03-11'),
+        new Interface_slide('90', './public/images/90.jpg', 'KST 관리자', '2026-11-25'),
         new Interface_slide('99', './public/images/99.jpg', 'KST', '2026-07-24'),
     ];
 
