@@ -1,0 +1,21 @@
+{
+  "name": "안산 반월역 버스 시간표",
+  "short_name": "반월역 버스",
+  "description": "안산 반월역에서 집까지 가는 버스 시간표입니다.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./public/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./public/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

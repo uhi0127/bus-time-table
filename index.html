@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="안산 반월역에서 집까지 가는 버스 시간표입니다.">
+    <title>안산 반월역 버스 시간표</title>
+
+    <!-- 파비콘 및 애플 아이콘 설정 -->
+    <link rel="icon" href="./public/favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="./public/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./public/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./public/favicon/apple-touch-icon.png">
+
+    <!-- PWA 관련 설정 -->
+    <meta name="theme-color" content="#2563eb">
+    <link rel="manifest" href="./manifest.json">
+
+    <!-- 웹 앱 표준 및 iOS 대응 설정 -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="반월역 버스">
+    
+    <!-- Open Graph (카카오톡·페이스북 등 링크 미리보기) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="안산 반월역 버스 시간표">
+    <meta property="og:title" content="안산 반월역 버스 시간표">
+    <meta property="og:description" content="안산 반월역에서 집까지 가는 버스 시간표입니다.">
+    <meta property="og:image" content="https://uhi0127.github.io/bus-time-table/public/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="안산 반월역에서 집까지 가는 버스 시간표">
+    <meta property="og:url" content="https://uhi0127.github.io/bus-time-table/">
+
+    <!-- Twitter / X 카드 (일부 앱에서 참고) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="안산 반월역 버스 시간표">
+    <meta name="twitter:description" content="안산 반월역에서 집까지 가는 버스 시간표입니다.">
+    <meta name="twitter:image" content="https://uhi0127.github.io/bus-time-table/public/images/og-image.png">
+    <!-- <link rel="icon" href="./public/favicon/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="./public/favicon/apple-touch-icon.png" sizes="180x180"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/css/style.css">
+    
+    <script src="./src/js/script.js" defer></script>
+    <script src="./src/js/app.js" defer></script>
+</head>
+<body>
+    <div id="btt"></div>
+    <noscript>
+        <section class="root">
+            <header class="header">
+                <div class="header-icon" aria-hidden="true">
+                    <img src="./public/favicon/android-chrome-192x192.png" alt="" width="56" height="56">
+                </div>
+                <h1>안산 반월역 버스 시간표</h1>
+                <p class="header-subtitle">반월역에서 집까지 가는 버스 시간표</p>
+            </header>
+            <div class="content">
+                <p class="footer-hint">이 페이지는 JavaScript가 켜져 있어야 시간표 이미지를 볼 수 있습니다.</p>
+                <ul class="text-container" style="list-style: none;">
+                    <li><a class="searchLink" href="https://kwbus.imweb.me/28?keyword_type=all&amp;keyword=8번" target="_blank" rel="noopener noreferrer"><span class="route-name">8번</span><span class="link-label">버스 노선 검색</span></a></li>
+                    <li><a class="searchLink" href="https://kwbus.imweb.me/28?keyword_type=all&amp;keyword=8-1번" target="_blank" rel="noopener noreferrer"><span class="route-name">8-1번</span><span class="link-label">버스 노선 검색</span></a></li>
+                    <li><a class="searchLink" href="https://kwbus.imweb.me/28?keyword_type=all&amp;keyword=22번" target="_blank" rel="noopener noreferrer"><span class="route-name">22번</span><span class="link-label">버스 노선 검색</span></a></li>
+                    <li><a class="searchLink" href="https://kwbus.imweb.me/28?keyword_type=all&amp;keyword=66번" target="_blank" rel="noopener noreferrer"><span class="route-name">66번</span><span class="link-label">버스 노선 검색</span></a></li>
+                    <li><a class="searchLink" href="https://kwbus.imweb.me/28?keyword_type=all&amp;keyword=90번" target="_blank" rel="noopener noreferrer"><span class="route-name">90번</span><span class="link-label">버스 노선 검색</span></a></li>
+                    <li><a class="searchLink" href="https://kwbus.imweb.me/28?keyword_type=all&amp;keyword=99번" target="_blank" rel="noopener noreferrer"><span class="route-name">99번</span><span class="link-label">버스 노선 검색</span></a></li>
+                </ul>
+            </div>
+        </section>
+    </noscript>
+</body>
+</html>
