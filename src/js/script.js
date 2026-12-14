@@ -202,6 +202,12 @@ class BusTimeTable {
                                 property: [{ className: 'nav-controls' }],
                                 children: [
                                     {
+                                        tag: 'button',
+                                        property: [{ className: 'btn prev', type: 'button' }],
+                                        text: '이전',
+                                        event: { click: () => this.slide(-1) }
+                                    },
+                                    {
                                         tag: 'div',
                                         property: [{ className: 'slide-counter' }],
                                         children: [
@@ -218,22 +224,10 @@ class BusTimeTable {
                                         ],
                                     },
                                     {
-                                        tag: 'div',
-                                        property: [{ className: 'buttonBox' }],
-                                        children: [
-                                            {
-                                                tag: 'button',
-                                                property: [{ className: 'btn prev', type: 'button' }],
-                                                text: '이전',
-                                                event: { click: () => this.slide(-1) }
-                                            },
-                                            {
-                                                tag: 'button',
-                                                property: [{ className: 'btn next', type: 'button' }],
-                                                text: '다음',
-                                                event: { click: () => this.slide(1) }
-                                            }
-                                        ]
+                                        tag: 'button',
+                                        property: [{ className: 'btn next', type: 'button' }],
+                                        text: '다음',
+                                        event: { click: () => this.slide(1) }
                                     },
                                 ],
                             },
@@ -242,7 +236,21 @@ class BusTimeTable {
                     {
                         tag: 'p',
                         property: [{ className: 'footer-hint' }],
-                        text: '👈 좌우 드래그, 키보드 방향키(← →), 버튼으로 시간표를 이동하세요 👉',
+                        children: [
+                            {
+                                tag: 'span',
+                                text: '👈 좌우 드래그',
+                            },
+                            {
+                                tag: 'span',
+                                property: [{ className: 'hint-keyboard' }],
+                                text: ', 키보드 방향키(← →)',
+                            },
+                            {
+                                tag: 'span',
+                                text: ', 버튼으로 시간표를 이동하세요 👉',
+                            },
+                        ],
                     },
                 ],
             }
@@ -445,7 +453,7 @@ class BusTimeTable {
 
     /**
      * @method updateCounter
-     * @description 현재 보이는 인덱스를 계산하여 상단 1 / 6 카운터를 업데이트합니다.
+     * @description 현재 보이는 인덱스를 계산하여 1 / 6 카운터를 업데이트합니다.
      */
     updateCounter() {
         if (this.counterEl) {
