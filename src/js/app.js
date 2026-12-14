@@ -2,7 +2,36 @@
  * @file app.js
  * @description 노선 데이터 정의 및 BusTimeTable 초기화 엔트리포인트
  */
+
+// 모바일·태블릿(PWA 및 새로고침 시 포함) 실제 가시 뷰포트 높이를 CSS 변수로 동기화
+const syncViewportHeight = () => {
+    const vv = window.visualViewport;
+    const height = (vv && vv.scale <= 1.01)
+        ? Math.min(window.innerHeight, vv.height)
+        : window.innerHeight;
+    document.documentElement.style.setProperty('--app-height', `${Math.floor(height)}px`);
+};
+
+syncViewportHeight();
+window.addEventListener('load', () => {
+    syncViewportHeight();
+    setTimeout(syncViewportHeight, 100);
+});
+window.addEventListener('pageshow', syncViewportHeight);
+window.addEventListener('resize', syncViewportHeight);
+window.addEventListener('orientationchange', () => {
+    setTimeout(syncViewportHeight, 100);
+});
+document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) syncViewportHeight();
+});
+if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', syncViewportHeight);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+    syncViewportHeight();
+    requestAnimationFrame(syncViewportHeight);
     /**
      * @class Interface_slide
      * @description 버스 시간표 슬라이드 아이템 구조체 클래스
